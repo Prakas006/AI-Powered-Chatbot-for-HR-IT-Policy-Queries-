@@ -1,0 +1,1 @@
+AI-Powered Chatbot for HR, IT & Policy Queries with Restricted Document Access. Built for public sector organizations, this intelligent chatbot uses Google Gemini AI and ChromaDB to provide instant, accurate answers. Features document-aware access control, semantic search, and fast response times under 5 seconds. Supports concurrent users.
