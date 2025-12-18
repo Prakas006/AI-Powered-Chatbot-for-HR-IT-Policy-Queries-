@@ -138,17 +138,7 @@ Visit: `http://127.0.0.1:8000`
 - 🏦 Banks & Financial Institutions
 - 🎓 Universities & Colleges
 
-## 👨‍💻 Team Members
 
-| Name               | Reg. No.     |
-|--------------------|--------------|
-| Nidhiksha M K      | 23BAD077     |
-| Poojith M          | 23BAD083     |
-| Praksraj C         | 23BAD085     |
-| Santhiya Varma S M | 23BAD103     |
-| Saravanan K        | 23BAD106     |
-| Navinraj S     | 23BAD306     |
-| Risha Venkatesh    | 23BMC043     |
 
 ## 📁 Project Structure
 
